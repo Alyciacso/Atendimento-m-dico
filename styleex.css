@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+width: 100%;
+    display: flex;
+justify-content:space-around;
+gap: 100px;
+/*flex-wrap: nowrap;*/
+align-items: center;
+height: 100vh;
+}
+.item1{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(6, 6, 137);
+}
+.item2{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(44, 44, 168);
+}
+  .item3{height: 200px;
+    width: 200px;
+    background-color: rgb(75, 75, 201);
+}
